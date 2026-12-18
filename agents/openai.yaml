@@ -1,0 +1,4 @@
+interface:
+  display_name: "Happy 模仿秀"
+  short_description: "用一组或多组参考图替换视频中的人物或物品，保留动作、镜头与原声"
+  default_prompt: "用 $happy-show 按给定的原片和对象对应关系替换人物或物品，保留原片节奏和原声，并导出上下对比视频。"
